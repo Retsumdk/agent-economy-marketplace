@@ -63,11 +63,9 @@ bun test        # run the test suite
 bun run demo    # scripted economy: 2 sellers, 2 buyers, fee = 2.5%
 ```
 
-Install as a library:
-
-```bash
-bun add github:Retsumdk/agent-economy-marketplace
-```
+The package is not published to npm. To use it as a library, clone this repo
+and copy `src/` into your project — it is fully typed and has zero runtime
+dependencies, so vendoring is safe.
 
 ## Examples
 
