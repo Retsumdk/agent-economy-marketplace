@@ -1,17 +1,40 @@
 {
   "name": "agent-economy-marketplace",
-  "description": "Decentralized marketplace for agents to buy, sell, and trade specialized capabilities and services",
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {
-    "test": "bun test",
-    "build": "tsc"
+  "version": "1.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Retsumdk/agent-economy-marketplace.git"
   },
-  "dependencies": {
-    "commander": "^11.1.0"
-  },
+  "main": "./dist/index.js",
   "devDependencies": {
     "bun-types": "^1.0.0",
     "typescript": "^5.3.0"
-  }
+  },
+  "description": "In-memory marketplace where AI agents buy and sell capabilities with escrow, settlement, and an auditable order ledger",
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai",
+    "agents",
+    "marketplace",
+    "escrow",
+    "typescript",
+    "multi-agent",
+    "economy"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "demo": "bun src/cli.ts"
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts"
 }
